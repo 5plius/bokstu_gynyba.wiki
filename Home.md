@@ -14,3 +14,10 @@ Trumpai apie žaidimą:
 
 --------------------------------------------------------------------------------------------------------------------------
 
+Versijos pakeitimai:
+
+--v01 Idėtas paprastas testavimui žemėlapis ir blokeliai dėti bokštams.
+--v02 Idėti pirmi bokšteliai ir priešai
+--v03 Idėtas bangų kontrolės skriptas
+--v04 Idėtos vartotojo sąsajos(meniu, pralaimėjimas, laimėjimas, pauzė)
+--v05 Užbaigtas paskutinis sprintas, sudėta 2/3 viso žaidimo (GameMaster valdomasis skriptas, PlayerStats, etc..)
