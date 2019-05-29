@@ -11,5 +11,6 @@ Trumpai apie žaidimą:
 4.	Tašku išsaugojimas kiekvienam žaidėjui.
 5.      Skirtingi bokštų šaudymo tipai
 
+
 --------------------------------------------------------------------------------------------------------------------------
 
